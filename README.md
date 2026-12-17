@@ -1,4 +1,4 @@
-# Cisco AnyConnect Download for Windows 10/11 — Setup Guide
+# Cisco AnyConnect Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [warevanta.pro](https://warevanta.pro/cisco-anyconne
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Cisco AnyConnect Windows UI — ac-auth.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-guide/main/docs/images/ac-auth.jpg)
+![Cisco AnyConnect Windows UI — ac-auth.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-download/main/docs/images/ac-auth.jpg)
 
 *Cisco AnyConnect interface screenshot (ac-auth.jpg).*
 
-![Cisco AnyConnect Windows UI — ac-connected.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-guide/main/docs/images/ac-connected.jpg)
+![Cisco AnyConnect Windows UI — ac-connected.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-download/main/docs/images/ac-connected.jpg)
 
 *Cisco AnyConnect interface screenshot (ac-connected.jpg).*
 
-![Cisco AnyConnect Windows UI — ac-main.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-guide/main/docs/images/ac-main.jpg)
+![Cisco AnyConnect Windows UI — ac-main.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-download/main/docs/images/ac-main.jpg)
 
 *Cisco AnyConnect interface screenshot (ac-main.jpg).*
 
-![Cisco AnyConnect Windows UI — ac-prefs.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-guide/main/docs/images/ac-prefs.jpg)
+![Cisco AnyConnect Windows UI — ac-prefs.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-download/main/docs/images/ac-prefs.jpg)
 
 *Cisco AnyConnect interface screenshot (ac-prefs.jpg).*
 
-![Cisco AnyConnect Windows UI — ac-vpn.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-guide/main/docs/images/ac-vpn.jpg)
+![Cisco AnyConnect Windows UI — ac-vpn.jpg](https://raw.githubusercontent.com/xfudzkyy/cisco-anyconnect-download/main/docs/images/ac-vpn.jpg)
 
 *Cisco AnyConnect interface screenshot (ac-vpn.jpg).*
 
@@ -96,8 +96,8 @@ Profile XML from IT may lock hosts and preferences. Removing the client without 
 ## Useful Links
 
 - ⬇ **[Cisco AnyConnect download (this site)](https://warevanta.pro/cisco-anyconnect/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://xfudzkyy.github.io/cisco-anyconnect-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/xfudzkyy/cisco-anyconnect-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://xfudzkyy.github.io/cisco-anyconnect-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/xfudzkyy/cisco-anyconnect-download)** — This documentation repository
 
 ## Disclaimer
 
