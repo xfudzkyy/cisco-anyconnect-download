@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xfudzkyy.github.io/cisco-anyconnect-guide/sitemap.xml
+Sitemap: https://xfudzkyy.github.io/cisco-anyconnect-download/sitemap.xml
