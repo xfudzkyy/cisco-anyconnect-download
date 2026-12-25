@@ -9,7 +9,7 @@ Need a **Cisco AnyConnect download** for Windows? **Cisco AnyConnect** (Secure C
 Whether you typed **cisco anyconnect download**, **cisco anyconnect**, or **anyconnect download**, keep to the package channel your company approves and verify the VPN group URL before saving credentials on a shared PC.
 
 <p align="center">
-  <a href="https://warevanta.pro/cisco-anyconnect/">
+  <a href="https://www.cisco.com/site/us/en/products/security/secure-client/index.html">
     <img src="https://img.shields.io/badge/DOWNLOAD-Cisco_AnyConnect_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="cisco anyconnect download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ Whether you typed **cisco anyconnect download**, **cisco anyconnect**, or **anyc
 3. Open the client, enter the VPN host, and select the correct group if shown.
 4. Authenticate, accept the banner, and test an internal site.
 
-More Windows package notes: [warevanta.pro](https://warevanta.pro/cisco-anyconnect/).
+More Windows package notes: [Cisco Secure Client](https://www.cisco.com/site/us/en/products/security/secure-client/index.html).
 
 ## What it does
 
@@ -95,7 +95,7 @@ Profile XML from IT may lock hosts and preferences. Removing the client without 
 
 ## Useful Links
 
-- ⬇ **[Cisco AnyConnect download (this site)](https://warevanta.pro/cisco-anyconnect/)** — Windows package + setup notes
+- ⬇ **[Cisco AnyConnect download (official)](https://www.cisco.com/site/us/en/products/security/secure-client/index.html)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://xfudzkyy.github.io/cisco-anyconnect-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/xfudzkyy/cisco-anyconnect-download)** — This documentation repository
 
